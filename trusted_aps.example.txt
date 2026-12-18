@@ -1,0 +1,3 @@
+# Format: SSID,BSSID (one per line)
+HomeWiFi,aa:bb:cc:dd:ee:01
+LabNetwork,aa:bb:cc:dd:ee:02
